@@ -15,12 +15,12 @@ export function AppShell() {
               </div>
               <div>
                 <p className="text-xs uppercase tracking-[0.3em] text-white/60">Trade Bot</p>
-                <h1 className="font-display text-2xl font-bold">Operator UI</h1>
+                <h1 className="font-display text-2xl font-bold">Robo Quant</h1>
               </div>
             </div>
-            <p className="mt-5 text-sm leading-6 text-white/70">
+            {/* <p className="mt-5 text-sm leading-6 text-white/70">
               Built around your Binance ingestion, support and resistance modeling, and trend labels.
-            </p>
+            </p> */}
           </div>
 
           <nav className="mt-6 space-y-2">

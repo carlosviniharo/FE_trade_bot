@@ -69,10 +69,8 @@ export function TrendLevelsPage() {
               ))}
             </Select>
           </Field>
-          <div className="flex items-end">
-            <Button type="submit" className="w-full md:w-auto">
-              Refresh chart
-            </Button>
+          <div className="md:pt-7">
+            <Button type="submit">Refresh chart</Button>
           </div>
         </form>
       </EndpointCard>

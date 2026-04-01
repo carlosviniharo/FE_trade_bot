@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { EndpointCard } from '@/components/ui/EndpointCard';
 import { Button } from '@/components/ui/Button';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -11,7 +11,10 @@ export function MarketEventsPage() {
   const [page, setPage] = useState(1);
   const bestEventsQuery = useBestMarketEvents();
   const eventsQuery = useMarketEvents(page, 10);
-
+ useEffect(() => {
+    console.log('bestEventsQuery', bestEventsQuery);
+  }, [bestEventsQuery]);
+  
   if (bestEventsQuery.isLoading && eventsQuery.isLoading) {
     return <LoadingPanel title="Loading market events..." />;
   }

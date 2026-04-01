@@ -10,7 +10,7 @@ import { navigationItems } from '@/data/navigation';
 export function DashboardPage() {
   return (
     <div className="space-y-6">
-      <Panel className="panel-grid overflow-hidden p-8 md:p-10">
+      {/* <Panel className="panel-grid overflow-hidden p-8 md:p-10">
         <div className="grid gap-10 xl:grid-cols-[1.25fr,0.95fr]">
           <div className="space-y-6">
             <SectionHeading
@@ -62,7 +62,7 @@ export function DashboardPage() {
             />
           </div>
         </div>
-      </Panel>
+      </Panel> */}
 
       <div className="grid gap-6 xl:grid-cols-[1.3fr,0.9fr]">
         <EndpointCard

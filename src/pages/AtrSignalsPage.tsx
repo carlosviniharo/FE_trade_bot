@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { EndpointCard } from '@/components/ui/EndpointCard';
@@ -10,10 +10,9 @@ import { formatNumber, formatPercent } from '@/lib/formatters';
 import { useAtr } from '@/features/market/useMarketQueries';
 
 export function AtrSignalsPage() {
-  const [draftSymbol, setDraftSymbol] = useState('BTCUSDT');
-  const [symbol, setSymbol] = useState('BTCUSDT');
+  const [draftSymbol, setDraftSymbol] = useState('BTC');
+  const [symbol, setSymbol] = useState('BTC');
   const atrQuery = useAtr(symbol);
-
   return (
     <div className="space-y-6">
       <SectionHeading
@@ -51,7 +50,7 @@ export function AtrSignalsPage() {
           body={getErrorMessage(atrQuery.error, 'Check the backend service and symbol format.')}
         />
       ) : null}
-
+ 
       {!atrQuery.isLoading && !atrQuery.isError && atrQuery.data ? (
         <div className="grid gap-4 lg:grid-cols-3">
           {atrQuery.data.atr_results.map((item) => (
